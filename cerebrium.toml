@@ -1,1 +1,0 @@
-[cerebrium.hardware] cpu = 3 memory = 12.0 compute = "AMPERE_A10" [cerebrium.dependencies.pip] "git+https://github.com/THU-MIG/yolov10.git" = "latest" ultralytics = "latest" huggingface_hub = "latest" supervision = "latest" safetensors = "latest" [cerebrium.dependencies.apt] libgl1-mesa-glx = "latest"
